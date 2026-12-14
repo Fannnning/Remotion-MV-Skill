@@ -1,0 +1,31 @@
+{
+  "name": "remotion-mv-skill",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js studio src/index.ts",
+    "render": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main out/mv.mp4 --ipv4",
+    "render:scene1": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene1-with-bgm.mp4 --frames=4-104 --codec=h264 --ipv4",
+    "render:scene2": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene2-with-bgm.mp4 --frames=105-206 --codec=h264 --ipv4",
+    "render:scene3": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene3-with-bgm.mp4 --frames=207-269 --codec=h264 --ipv4",
+    "render:scene4": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene4-with-bgm.mp4 --frames=270-319 --codec=h264 --ipv4",
+    "render:scene5": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene5-with-bgm.mp4 --frames=320-412 --codec=h264 --ipv4",
+    "render:scene6": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene6-with-bgm.mp4 --frames=413-513 --codec=h264 --ipv4",
+    "render:scene7": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene7-with-bgm.mp4 --frames=514-614 --codec=h264 --ipv4",
+    "render:scene8": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene8-with-bgm.mp4 --frames=615-703 --codec=h264 --ipv4",
+    "render:scene9": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene9-with-bgm.mp4 --frames=704-821 --codec=h264 --ipv4",
+    "render:scene10": "node --dns-result-order=ipv4first --preserve-symlinks --preserve-symlinks-main node_modules/@remotion/cli/remotion-cli.js render src/index.ts Main outputs/scene10-with-bgm.mp4 --frames=822-840 --codec=h264 --ipv4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
+
